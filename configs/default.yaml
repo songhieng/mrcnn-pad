@@ -1,0 +1,36 @@
+# Default configuration for MRCNN-PAD training and evaluation
+
+# Data settings
+data:
+  root: "data/replay_attack"  # Change this to your dataset path
+  size: 128
+  batch_size: 64
+  num_workers: 4
+
+# Model settings
+model:
+  type: "mrcnn"  # Options: mrcnn, cnn, cnn_occ
+  size: 128
+
+# Training settings
+training:
+  epochs: 30
+  learning_rate: 1e-3
+  seed: 1337
+  device: "auto"  # auto, cuda, cpu
+
+# Evaluation settings
+evaluation:
+  split: "test"  # dev, test
+  batch_size: 64
+
+# Adversarial evaluation
+adversarial:
+  attack: "deepfool"  # fgsm, deepfool
+  eps: 0.031  # For FGSM (8/255)
+  steps: 50   # For DeepFool
+
+# Visualization settings
+visualization:
+  samples: 128
+  output_dir: "results"

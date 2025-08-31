@@ -1,0 +1,13 @@
+torch>=2.1
+torchvision>=0.16
+torchaudio>=2.1
+opencv-python
+numpy
+tqdm
+scikit-learn
+matplotlib
+pillow
+pyyaml
+einops
+torchattacks  # for FGSM / DeepFool (adversarial eval)
+facenet-pytorch  # optional: MTCNN face crops if needed
